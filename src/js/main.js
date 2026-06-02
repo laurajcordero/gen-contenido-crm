@@ -545,4 +545,3 @@ function openGmail() {
   window.open(`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(lead?.email || '')}&su=${s}&body=${b}`, '_blank');
 }
 
-export { initApp };
