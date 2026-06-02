@@ -1,0 +1,18 @@
+{
+  "name": "gen-contenido-crm",
+  "version": "1.0.0",
+  "description": "CRM para agencia de contenido Gen Contenido",
+  "main": "src/index.html",
+  "type": "module",
+  "scripts": {
+    "dev": "python -m http.server 5000 --directory .",
+    "start": "python -m http.server 5000 --directory .",
+    "build": "echo 'Build complete'"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.38.0"
+  },
+  "keywords": ["crm", "leads", "sales"],
+  "author": "Gen Contenido",
+  "license": "MIT"
+}
